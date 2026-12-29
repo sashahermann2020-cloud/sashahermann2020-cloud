@@ -14,15 +14,55 @@ I conduct research, design digital services and develop product and marketing st
 
 ## Selected projects
 
-### NOSTRES
-An independent multilingual information service that helps people navigate administrative procedures abroad through personalized, source-based guidance.
+### NOSTRES 
+
+A multilingual information service that helps people navigate administrative procedures abroad through personalised guidance.
+
+**My work:** regulatory and administrative research, personalisation logic, information architecture, accessibility, content and localisation.
 
 [Website](https://nostres.world/) · [Public repository](https://github.com/sashahermann2020-cloud/NOSTRES-public)
 
 ### Crypto Step Guide
-A multilingual educational service that explains digital assets and country-specific procedures in clear, accessible language.
+
+A multilingual educational service explaining digital assets and country-specific procedures in clear, accessible language.
+
+**My work:** research into local regulations and service providers, methodology for assessing sources and conditions, product design, instructional content and localisation.
 
 [Website](https://crypto-step-guide.com/) · [Public repository](https://github.com/sashahermann2020-cloud/crypto-step-guide-public)
+
+### Cosa Fare in Piemonte
+
+A five-language regional guide to cultural events, local producers and day trips in Piedmont, Italy.
+
+**My work:** market and destination research, product concept, event and itinerary planning, content strategy, localisation and multilingual SEO.
+
+[Website](https://cosafareinpiemonte.eu/)
+
+### VseGo
+
+An outdoor planning service for discovering hiking routes and preparing trips around individual preferences and safety requirements.
+
+**My work:** route and source research, product design, personalised planning logic, map-based user experience and multilingual content.
+
+[Website](https://vsego.eu/)
+
+### Golodos
+
+An Android time-tracking application for eating and fasting periods, published on RuStore.
+
+**My work:** product concept, user experience, interface design and product publication.
+
+[RuStore](https://www.rustore.ru/catalog/app/com.sashahermann.fastingtracker)
+
+## AI research and prototyping
+
+### Leff
+
+A technical prototype of a personal AI assistant with locally running language models on Android.
+
+**My work:** researching and evaluating local language models, exploring on-device inference, testing responses and defining the assistant's functional and interaction requirements.
+
+Other digital services are currently in research and development.
 
 ## Portfolio & contact
 
